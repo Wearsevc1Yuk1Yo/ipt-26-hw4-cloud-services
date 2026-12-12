@@ -36,7 +36,7 @@ RAM: 2 ГиБ
 
 Внутренний IP: 10.128.0.3
 
-Внешний IP: 62.84.125.238
+Внешний IP: 62.84.125.238 (динамический, на момент выполнения задания)
 
 ### Скриншоты сети и подсети
 
@@ -53,3 +53,9 @@ RAM: 2 ГиБ
 ![screenshot5](image-5.png)
 ![screenshot6](image-6.png)
 
+----
+### Дополнительно - расходы
+
+![alt text](billing.png)
+![alt text](image-8.png) ![alt text](image-9.png)
+![alt text](image-10.png)
